@@ -1,0 +1,87 @@
+site_name: ORCA Docs
+
+theme:
+  name: material
+  font: false
+  logo: assets/icons/Logo-ORCA-black.svg
+  favicon: assets/icons/PortX-Darker-Glyph.png
+  palette:
+    - scheme: default
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search
+  - mermaid2
+
+nav:
+  - Home: index.md
+  - ORCA Spec:
+    - Home: ORCA-spec/index.md
+    - Overview: ORCA-spec/overview.md
+    - Account: ORCA-spec/account.md
+    - Documents: ORCA-spec/documents.md
+    - Loan Spec: ORCA-spec/loan-spec.md
+    - Money Movement: ORCA-spec/money-movement.md
+    - Party: ORCA-spec/party.md
+  - Implementations:
+    - FCO:
+      - ORCA:
+        - Home: implementations/FCO/ORCA/index.md
+        - Overview: implementations/FCO/ORCA/overview.md
+        - Account:
+          - Account: implementations/FCO/ORCA/account/account.md
+        - Loan:
+          - Loan Domain: implementations/FCO/ORCA/loan/loan-spec.md
+          - Loan Accounts: implementations/FCO/ORCA/loan/loans.md
+          - Loan Parties Relations: implementations/FCO/ORCA/loan/loan-parties.md
+          - Loan Collaterals Relations: implementations/FCO/ORCA/loan/loan-collaterals.md
+          - Collaterals: implementations/FCO/ORCA/loan/collaterals.md
+          - Escrow Accounts: implementations/FCO/ORCA/loan/escrows.md
+          - Loan Transactions History: implementations/FCO/ORCA/loan/loan-transactions.md
+        - Money Movement:
+          - Money Movement: implementations/FCO/ORCA/money-movement/money-movement.md
+        - Party:
+          - Party: implementations/FCO/ORCA/party/party.md
+      - Wrapper:
+        - Home: implementations/FCO/wrapper/index.md
+        - Overview: implementations/FCO/wrapper/overview.md
+        - Authentication: implementations/FCO/wrapper/authentication.md
+        - Error Handling: implementations/FCO/wrapper/error-handling.md
+    - SYMITAR:
+      - ORCA:
+        - Home: implementations/SYMITAR/ORCA/index.md
+        - Overview: implementations/SYMITAR/ORCA/overview.md
+        - Account:
+          - Account: implementations/SYMITAR/ORCA/account/account.md
+        - Loan:
+          - Loan Spec: implementations/SYMITAR/ORCA/loan/loan-spec.md
+        - Money Movement:
+          - Money Movement: implementations/SYMITAR/ORCA/money-movement/money-movement.md
+        - Party:
+          - Party: implementations/SYMITAR/ORCA/party/party.md
+      - Wrapper:
+        - Home: implementations/SYMITAR/wrapper/index.md
+        - Overview: implementations/SYMITAR/wrapper/overview.md
+        - Authentication: implementations/SYMITAR/wrapper/authentication.md
+        - Error Handling: implementations/SYMITAR/wrapper/error-handling.md
+
+markdown_extensions:
+  - toc:
+      permalink: "#"
+  - tables
+  - fenced_code
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+

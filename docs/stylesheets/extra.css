@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,300;0,400;0,500;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;700&display=swap');
+
+/* ── Light scheme ── */
+:root,
+[data-md-color-scheme="default"] {
+  /* Background & text */
+  --md-default-bg-color: #ffffff;
+  --md-default-fg-color: #1a1a1a;
+  --md-default-fg-color--light: #505050;
+  --md-default-fg-color--lighter: #a0a0a0;
+  --md-default-fg-color--lightest: #e0e0e0;
+
+  /* Primary – brand teal */
+  --md-primary-fg-color: #1eb8cc;
+  --md-primary-fg-color--light: #12D0FA;
+  --md-primary-fg-color--dark: #178e9c;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #f5fafb;
+
+  /* Accent – brand gold */
+  --md-accent-fg-color: #FD9E11;
+  --md-accent-fg-color--transparent: rgba(232, 186, 66, 0.1);
+  --md-accent-bg-color: #ffffff;
+
+  /* Code */
+  --md-code-bg-color: #f5f6f8;
+  --md-code-fg-color: #1a1a1a;
+  --md-code-hl-color: rgba(30, 184, 204, 0.12);
+
+  /* Fonts */
+  --md-typeset-font-family: "Fira Sans", "Geist", "Roboto", "Arial", sans-serif;
+  --md-code-font-family: "IBM Plex Mono", "Geist Mono", monospace;
+}
+
+/* ── Dark scheme ── */
+[data-md-color-scheme="slate"] {
+  /* Background & text */
+  --md-default-bg-color: #0f1215;
+  --md-default-fg-color: #e8e8e8;
+  --md-default-fg-color--light: #b0b0b0;
+  --md-default-fg-color--lighter: #707070;
+  --md-default-fg-color--lightest: #383838;
+
+  /* Primary – brand teal */
+  --md-primary-fg-color: #1eb8cc;
+  --md-primary-fg-color--light: #4dd0e1;
+  --md-primary-fg-color--dark: #178e9c;
+  --md-primary-bg-color: #161b1e;
+  --md-primary-bg-color--light: #1c2226;
+
+  /* Accent – brand gold (brighter in dark) */
+  --md-accent-fg-color: #f0c85a;
+  --md-accent-fg-color--transparent: rgba(240, 200, 90, 0.12);
+  --md-accent-bg-color: #161b1e;
+
+  /* Code */
+  --md-code-bg-color: #1c2226;
+  --md-code-fg-color: #e0e0e0;
+  --md-code-hl-color: rgba(30, 184, 204, 0.15);
+
+  /* Fonts */
+  --md-typeset-font-family: "Fira Sans", "Geist", "Roboto", "Arial", sans-serif;
+  --md-code-font-family: "IBM Plex Mono", "Geist Mono", monospace;
+}
+
+/* ── Global smoothing ── */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Logo: swap dark/light versions ── */
+/* Light mode: dark logo (default, set in mkdocs.yml) */
+[data-md-color-scheme="slate"] .md-header__button.md-logo img,
+[data-md-color-scheme="slate"] .md-nav__button.md-logo img {
+  content: url("../assets/icons/Logo-ORCA-white.svg");
+}
+
+/* ── Navbar header bar ── */
+.md-header {
+  background-color: var(--md-primary-fg-color);
+}
+
+/* ── Tabs & nav accents ── */
+.md-tabs {
+  background-color: var(--md-primary-fg-color--dark);
+}
+
+/* ── Links in content ── */
+.md-typeset a {
+  color: var(--md-primary-fg-color--dark);
+}
+.md-typeset a:hover {
+  color: var(--md-accent-fg-color);
+}
+
+[data-md-color-scheme="slate"] .md-typeset a {
+  color: var(--md-primary-fg-color--light);
+}
+[data-md-color-scheme="slate"] .md-typeset a:hover {
+  color: var(--md-accent-fg-color);
+}
+
